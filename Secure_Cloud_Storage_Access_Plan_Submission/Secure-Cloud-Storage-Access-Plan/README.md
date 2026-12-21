@@ -85,6 +85,10 @@ Additional safeguards include private storage, versioning, upload validation, ma
 The proposed design keeps student records private by default, gives each role only the access required for its work, encrypts information during storage and transfer, and maintains protected backups. Server-side authorisation, audit logging, and regular restore tests help reduce unauthorised access and data loss.
 
 ## Author
-**Ajay**  
+**K Ajay**  
 **Task:** Secure Storage and Access Plan  
 **Domain:** Cloud Computing
+
+## Star
+
+If you like this repository please hit with a star!!
